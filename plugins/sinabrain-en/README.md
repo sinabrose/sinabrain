@@ -10,7 +10,7 @@ A rules-only AI work OS for Claude Code and Codex: a second brain that keeps not
 
 ## What this plugin runs or changes
 - **Runs:** nothing. No hooks, scripts, local MCP servers or executables; every file is Markdown or JSON.
-- **Changes, only inside the folder you opened:** adds rule sections to CLAUDE.md and AGENTS.md (existing content is kept; a section with the same heading is replaced by the newer version), creates note folders (notes, personas, hubs, letters, inbox, assets, archive), writes and updates notes from your work, and records installed pieces in notes/installed-pieces.md.
+- **Changes, only inside the folder you opened:** adds rule sections to CLAUDE.md and AGENTS.md (existing content is kept; a section with the same heading is updated to the newer version while keeping what you added, changed or removed), creates note folders (notes, personas, hubs, letters, inbox, assets, archive), writes and updates notes from your work, records installed pieces in notes/installed-pieces.md, and saves the original rules to assets/installed-pieces/sinabrain.md for the next update.
 - **Does not** touch files outside that folder or Claude's settings and permissions, and sends no data anywhere.
 
 ## Example prompts (after installing)

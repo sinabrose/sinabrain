@@ -1,0 +1,24 @@
+{
+  "name": "sinabrose",
+  "owner": {
+    "name": "sinabrose",
+    "url": "https://sinabrose.com"
+  },
+  "description": "sinabrose — pieces of a one-person AI work setup for Claude Code and Codex (https://sinabrose.com).",
+  "plugins": [
+    {
+      "name": "sinabrain",
+      "source": "./plugins/sinabrain",
+      "description": "프롬프트 한 장으로 내 폴더를 AI 업무 OS로 만듭니다. AI가 일 이야기를 노트로 축적했다가 다시 조회하고, 업무마다 담당을 나눠 일하고, 담당끼리 업무를 인계하고, 노트가 수천 개로 늘어도 가볍게 찾습니다.",
+      "version": "2.0.0",
+      "homepage": "https://sinabrose.com/sinabrain/"
+    },
+    {
+      "name": "sinabrain-en",
+      "source": "./plugins/sinabrain-en",
+      "description": "A rules-only AI work OS for Claude Code and Codex: a second brain that keeps notes current, role assistants that keep their own context for months, handoffs between them, and operating rules that keep it all light as it grows.",
+      "version": "2.0.0",
+      "homepage": "https://sinabrose.com/sinabrain/"
+    }
+  ]
+}

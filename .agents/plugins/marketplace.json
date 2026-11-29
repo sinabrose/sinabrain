@@ -1,0 +1,32 @@
+{
+  "name": "sinabrose",
+  "interface": {
+    "displayName": "sinabrose"
+  },
+  "plugins": [
+    {
+      "name": "sinabrain",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sinabrain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sinabrain-en",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sinabrain-en"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

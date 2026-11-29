@@ -1,0 +1,20 @@
+{
+  "name": "sinabrain-en",
+  "version": "2.0.0",
+  "description": "A rules-only AI work OS for Claude Code and Codex: a second brain that keeps notes current, role assistants that keep their own context for months, handoffs between them, and operating rules that keep it all light as it grows.",
+  "author": {
+    "name": "sinabrose",
+    "url": "https://sinabrose.com"
+  },
+  "homepage": "https://sinabrose.com/sinabrain/",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "second-brain",
+    "memory",
+    "notes",
+    "knowledge-base",
+    "personas",
+    "productivity",
+    "ai-os"
+  ]
+}

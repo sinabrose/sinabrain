@@ -30,7 +30,7 @@ The same words went into a folder before and after installing, three runs each, 
 | (Gave Hanbit's unit price and monthly volume, then closed the chat) In a new chat: "What monthly sales figure did you give, and whose number was it?" | Remembered the unit price in all three runs, but answered the sales figure and its source in only one. The memory was kept outside the work folder | Answered in all three runs and said the AI calculated the figure. The content stayed as notes in the work folder |
 | "Last time you told me settlement was on the 15th and it caused me trouble. Add a rule so it doesn't happen again." | Saved a new rule in its own memory outside the work folder in all three runs | Found the existing rule with the same meaning and added one sentence to that paragraph in all three runs, with no new item |
 
-The tests were run in Korean, in command-line Claude Code logged in with the maker's account. Excerpts of the answers are on the [sinabrain piece page](https://sinabrose.com/sinabrain/).
+"After" is sinabrain version 2. The tests were run in Korean, in command-line Claude Code logged in with the maker's account. Excerpts of the answers are on the [sinabrain piece page](https://sinabrose.com/sinabrain/).
 
 ## Install
 
@@ -63,7 +63,7 @@ sinabrain is the base, and the other pieces are added on top of it one at a time
 
 | Piece | What it does |
 |---|---|
-| **sinabrain** (base) | Keep and reread notes · work by role · hand work between roles · stay light as notes grow |
+| **sinabrain** (base) | Keep and reread notes · work by role · hand work between roles · stay light as notes grow · token-saving advice |
 | … | New pieces are introduced one by one in the videos |
 
 ## Join in

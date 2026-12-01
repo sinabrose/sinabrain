@@ -63,7 +63,7 @@ sinabrain is the base, and the other pieces are added on top of it one at a time
 
 | Piece | What it does |
 |---|---|
-| **sinabrain** (base) | Keep and reread notes · work by role · hand work between roles · stay light as notes grow · token-saving advice |
+| **sinabrain** (base) | Keep and reread notes · work by role · hand work between roles · stay light as notes grow |
 | … | New pieces are introduced one by one in the videos |
 
 ## Join in

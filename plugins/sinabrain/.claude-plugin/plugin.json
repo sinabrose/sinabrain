@@ -1,6 +1,6 @@
 {
   "name": "sinabrain",
-  "version": "8.0.0",
+  "version": "9.0.0",
   "description": "프롬프트 한 장으로 내 폴더를 AI 업무 OS로 만듭니다. AI가 일 이야기를 노트로 축적했다가 다시 조회하고, 업무마다 담당을 나눠 일하고, 담당끼리 업무를 인계하고, 노트가 수천 개로 늘어도 가볍게 찾습니다.",
   "author": {
     "name": "sinabrose",

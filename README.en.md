@@ -18,7 +18,7 @@ If one chat finds the topic, writes the script and makes the video, the earlier 
 
 - **Close the window and it still carries on.** The AI saves decisions and numbers as notes without being told, and days later in a new chat it finds that note and answers. Each line shows whether you said it or the AI calculated it.
 - **Each role holds the context of its own work.** Every chat, such as a sales role or a script role, has a role note and a hub note (a status board), so even after the conversation is compacted it rereads the work in progress and the deferred tasks and carries on.
-- **Roles hand work to each other.** You don't copy results between chats. If the receiving role's chat is open it gets a message; if not, a letter is left in the mailbox. If you run several companies, each company has its own roles, and work is handed to another company's roles the same way.
+- **Roles hand work to each other.** You don't copy results between chats. If the receiving role's chat is open it gets a message; if not, a letter is left in the mailbox.
 - **It gets lighter as it grows.** Even with thousands of notes, the AI enters from the hub and reads only the few notes it needs. Asked to add a rule, it first looks for an existing rule with the same meaning and revises that rule rather than adding a new one.
 
 ## What changes after installing
